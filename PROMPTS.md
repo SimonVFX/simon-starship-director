@@ -1,6 +1,6 @@
 # 我给 Codex 的开工单和返工话术
 
-作者　[Simon](https://github.com/thezhao118-cmyk)　·　[Simon 星舰导演](https://github.com/thezhao118-cmyk/simon-starship-director)
+作者　[Simon](https://github.com/SimonVFX)　·　[Simon 星舰导演](https://github.com/SimonVFX/simon-starship-director)
 
 按星舰项目的制作经历重新整理，可直接改成你的题材。它们是可复用的写法，不是聊天记录逐字导出。我的习惯是第一轮把目的说透，下一轮只解决眼前最要紧的一件事。
 
