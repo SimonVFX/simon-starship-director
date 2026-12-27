@@ -1,0 +1,11 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+*.blend
+*.blend[0-9]*
+*.log
+.env*
+.agents/
+output/
+renders/
