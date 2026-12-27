@@ -1,6 +1,6 @@
 # 《声音还在海上》里，我怎么跟 Codex 说镜头
 
-作者　[Simon](https://github.com/thezhao118-cmyk)　·　[Simon 星舰导演](https://github.com/thezhao118-cmyk/simon-starship-director)
+作者　[Simon](https://github.com/SimonVFX)　·　[Simon 星舰导演](https://github.com/SimonVFX/simon-starship-director)
 
 这篇按做片时的几次返工整理重写。引号里是我今天会怎么开口。每轮下面写的是我要等到手的东西。片子按 60 fps 做，有几段我只看了图，能说到哪儿，得分清楚。
 
